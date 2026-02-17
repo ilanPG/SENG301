@@ -1,0 +1,14 @@
+/csse/users/ige22/Documents/seng301/SENG301Lab1/bin/Debug/net10.0/SENG301Lab1
+/csse/users/ige22/Documents/seng301/SENG301Lab1/bin/Debug/net10.0/SENG301Lab1.deps.json
+/csse/users/ige22/Documents/seng301/SENG301Lab1/bin/Debug/net10.0/SENG301Lab1.runtimeconfig.json
+/csse/users/ige22/Documents/seng301/SENG301Lab1/bin/Debug/net10.0/SENG301Lab1.dll
+/csse/users/ige22/Documents/seng301/SENG301Lab1/bin/Debug/net10.0/SENG301Lab1.pdb
+/csse/users/ige22/Documents/seng301/SENG301Lab1/obj/Debug/net10.0/SENG301Lab1.GeneratedMSBuildEditorConfig.editorconfig
+/csse/users/ige22/Documents/seng301/SENG301Lab1/obj/Debug/net10.0/SENG301Lab1.AssemblyInfoInputs.cache
+/csse/users/ige22/Documents/seng301/SENG301Lab1/obj/Debug/net10.0/SENG301Lab1.AssemblyInfo.cs
+/csse/users/ige22/Documents/seng301/SENG301Lab1/obj/Debug/net10.0/SENG301Lab1.csproj.CoreCompileInputs.cache
+/csse/users/ige22/Documents/seng301/SENG301Lab1/obj/Debug/net10.0/SENG301Lab1.dll
+/csse/users/ige22/Documents/seng301/SENG301Lab1/obj/Debug/net10.0/refint/SENG301Lab1.dll
+/csse/users/ige22/Documents/seng301/SENG301Lab1/obj/Debug/net10.0/SENG301Lab1.pdb
+/csse/users/ige22/Documents/seng301/SENG301Lab1/obj/Debug/net10.0/SENG301Lab1.genruntimeconfig.cache
+/csse/users/ige22/Documents/seng301/SENG301Lab1/obj/Debug/net10.0/ref/SENG301Lab1.dll
